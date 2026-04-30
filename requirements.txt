@@ -1,0 +1,17 @@
+gradio<6
+python-dotenv
+openai
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-openai
+langchain-huggingface
+chromadb
+pandas
+pydantic
+tqdm
+litellm
+tenacity
+sentence-transformers
