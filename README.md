@@ -1,6 +1,10 @@
 # RAG Knowledge Worker
 
+> [Live demo](https://rag-knowledge-worker.onrender.com) (free-tier hosting — spins down after 15 min idle, first load can take ~30s to wake up).
+
 A Retrieval-Augmented Generation (RAG) chatbot that answers questions about **Insurellm**, a fictional insurance technology company. It loads markdown documents from the `knowledge-base/`, embeds them into a Chroma vector store, and uses an OpenAI LLM to answer questions grounded in the retrieved context.
+
+![RAG Knowledge Worker demo — answering a question with retrieved source context](docs/demo.gif)
 
 ![Screenshot](docs/screenshot.png)
 
