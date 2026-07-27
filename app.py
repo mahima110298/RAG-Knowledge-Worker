@@ -1,3 +1,5 @@
+import os
+
 import gradio as gr
 from dotenv import load_dotenv
 
@@ -54,7 +56,7 @@ def main():
             put_message_in_chatbot, inputs=[message, chatbot], outputs=[message, chatbot]
         ).then(chat, inputs=chatbot, outputs=[chatbot, context_markdown])
 
-    ui.launch()
+    ui.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
 
 
 if __name__ == "__main__":
